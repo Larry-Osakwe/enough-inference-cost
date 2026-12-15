@@ -48,8 +48,8 @@
     "source": "first-party"
   },
   "gpt-5.6-sol": {
-    "inputPerMTok": 4,
-    "outputPerMTok": 20,
+    "inputPerMTok": 5,
+    "outputPerMTok": 30,
     "contextWindow": 922000,
     "minCacheablePrefix": 0,
     "provider": "OpenAI",
@@ -157,8 +157,8 @@
     "source": "first-party"
   },
   "deepseek-v4-flash": {
-    "inputPerMTok": 0.44,
-    "outputPerMTok": 1.32,
+    "inputPerMTok": 0.3,
+    "outputPerMTok": 1.2,
     "contextWindow": 1000000,
     "minCacheablePrefix": 0,
     "provider": "DeepSeek",
